@@ -1,6 +1,1 @@
-{
-  "version": "1.0.39",
-  "url": "https://github.com/habinhminh124-coder/AutoRallyClashOfCritter/releases/download/v1.0.39/AutoRally.exe",
-  "notes": "Fix RUN stuck opening; report bug retry/compressed.",
-  "mandatory": true
-}
+{"version": "1.0.40", "url": "https://github.com/habinhminh124-coder/AutoRallyClashOfCritter/releases/download/v1.0.40/AutoRally.exe", "notes": "Stage popup X avoids VN 18+ badge.", "mandatory": true}
